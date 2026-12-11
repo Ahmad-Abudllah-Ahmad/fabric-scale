@@ -5,8 +5,8 @@
   "type": "module",
   "description": "Apple-inspired Professional Fabric Weight Scale & Inventory Dashboard with Real-time Tare & Tube Compensation",
   "scripts": {
-    "dev": "node init && vite --port 3000 --open",
-    "build": "node init && vite build",
+    "dev": "node initiate && vite --port 3000 --open",
+    "build": "node initiate && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
